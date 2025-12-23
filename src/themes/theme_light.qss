@@ -1,0 +1,206 @@
+#appFrame {
+  background: #ffffff;
+  border-radius: 0px;
+  border: none;
+}
+#sidebar {
+  background: #ffffff;
+  color: #1f2328;
+  border-right: 1px solid #e2e6ec;
+}
+#chatList {
+  background: #ffffff;
+  border: none;
+}
+#chatList QWidget {
+  background: transparent;
+}
+#sidebarHeaderLabel {
+  font-weight: 700;
+  font-size: 14px;
+  color: #1f2328;
+}
+#sidebarHeaderButton {
+  background: transparent;
+  color: #6b7480;
+  border: none;
+  font-weight: 700;
+}
+#sidebarSearch {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 6px 10px;
+  font-size: 13px;
+  color: #6b7480;
+  border: 1px solid #e2e6ec;
+}
+#sidebarSearch::placeholder {
+  color: #9aa4b2;
+}
+#chatItem {
+  background: #ffffff;
+  border-radius: 14px;
+  border: 1px solid #e2e6ec;
+}
+#chatItem[active="true"] {
+  background: #fff3e8;
+  border: 1px solid #ffb89a;
+}
+#chatName {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1f2328;
+}
+#chatPreview {
+  font-size: 12px;
+  color: #8b95a1;
+}
+QLabel#chatBadge {
+  background-color: #ff4d4f;
+  color: #ffffff;
+  border-radius: 11px;
+  padding: 0px;
+  border: none;
+  font-size: 10px;
+  font-weight: 700;
+  min-width: 22px;
+  min-height: 22px;
+  max-width: 22px;
+  max-height: 22px;
+}
+#mainPanel {
+  background: #f3f4f6;
+}
+#timelineHost,
+EListWidget,
+EIMLazyListView {
+  background: #f3f4f6;
+}
+#topbar {
+  background: #ffffff;
+  border-bottom: 1px solid #e2e6ec;
+}
+#topbarName {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1f2328;
+}
+#topbarStatus {
+  font-size: 12px;
+  color: #6b7480;
+}
+QPushButton[pill="true"] {
+  background: #f1f4f9;
+  color: #6b7480;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 12px;
+  border: none;
+}
+QPushButton[roundIcon="true"] {
+  background: #ffffff;
+  color: #6b7480;
+  border-radius: 18px;
+  border: 1px solid #e2e6ec;
+  font-weight: 700;
+  font-size: 12px;
+  min-width: 36px;
+  min-height: 36px;
+}
+QPushButton[roundIcon="true"]:hover {
+  background: #f1f4f9;
+}
+#timelineHost {
+  background: #f3f4f6;
+}
+#composer {
+  background: #ffffff;
+  border-top: 1px solid #e2e6ec;
+}
+#composerTool {
+  background: #f3f6fb;
+  color: #3c91e6;
+  border-radius: 12px;
+  border: none;
+  font-weight: 700;
+  font-size: 14px;
+}
+#composerInput {
+  background: #f8f9fb;
+  border: 1px solid #e2e6ec;
+  border-radius: 16px;
+  padding: 10px 14px;
+  font-size: 14px;
+  color: #6b7480;
+  min-height: 38px;
+}
+#composerInput::placeholder {
+  color: #6b7480;
+}
+#composerSend {
+  background: #ff7a59;
+  color: #ffffff;
+  border-radius: 16px;
+  padding: 6px 14px;
+  font-weight: 700;
+  border: none;
+  font-size: 12px;
+  min-height: 32px;
+  min-width: 64px;
+}
+#selectionBar {
+  background: #fff3e8;
+  border-bottom: 1px solid #f2c9b8;
+}
+#selectionLabel {
+  font-weight: 700;
+  color: #8c4a35;
+  font-size: 12px;
+}
+QPushButton[selectionPill="true"] {
+  background: #ffffff;
+  color: #8c4a35;
+  border: 1px solid #f0c7b6;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 12px;
+}
+
+QScrollBar:vertical {
+  background: transparent;
+  width: 10px;
+  margin: 4px 2px;
+}
+QScrollBar::handle:vertical {
+  background: rgba(148, 163, 184, 0.6);
+  border-radius: 5px;
+  min-height: 30px;
+}
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+  height: 0px;
+  background: transparent;
+}
+QScrollBar::add-page:vertical,
+QScrollBar::sub-page:vertical {
+  background: transparent;
+}
+QScrollBar:horizontal {
+  background: transparent;
+  height: 10px;
+  margin: 2px 4px;
+}
+QScrollBar::handle:horizontal {
+  background: rgba(148, 163, 184, 0.6);
+  border-radius: 5px;
+  min-width: 30px;
+}
+QScrollBar::add-line:horizontal,
+QScrollBar::sub-line:horizontal {
+  width: 0px;
+  background: transparent;
+}
+QScrollBar::add-page:horizontal,
+QScrollBar::sub-page:horizontal {
+  background: transparent;
+}
