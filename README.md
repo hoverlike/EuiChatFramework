@@ -1,4 +1,6 @@
-# EUI Chat Framework | EUI 聊天框架
+<div align="center">
+  <img src="static/logo.png" alt="Logo" width="256" />
+</div>
 
 [English](#what-is-eui-chat-framework) | [中文](#什么是-eui-chat-framework)
 
