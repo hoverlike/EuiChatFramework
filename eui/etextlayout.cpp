@@ -108,7 +108,11 @@ int ETextLayout::hitTest(const QPoint &pos) const
 		if (pos.y() >= top && pos.y() < bottom)
 		{
 			const auto cursor = line.xToCursor(pos.x());
-			return std::min(std::max(cursor, 0), m_text.size());
+
+
+            int textSize = static_cast<int>(m_text.size());
+            return std::min(std::max(cursor, 0), textSize);
+
 		}
 	}
 	if (pos.y() > m_height)
